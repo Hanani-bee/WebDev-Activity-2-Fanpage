@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+
+<head>
+  <meta charset="UTF-8">
+  <title>Jane Austen Fanpage: The Classics</title>
+  <style>
+    body {
+      font-family: Georgia, serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f9f6f1;
+      color: #333;
+    }
+
+    header {
+      background-color: #c4a484;
+      text-align: center;
+      padding: 20px;
+      font-size: 2em;
+      font-weight: bold;
+      color: white;
+    }
+    .intro {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 30px;
+      padding: 40px;
+      background-color: #fffaf3;
+      border-bottom: 2px solid #ddd;
+    }
+
+    .intro img {
+      width: 200px;
+      height: auto;
+      border: 3px solid #c4a484;
+      box-shadow: 4px 6px 10px rgba(0, 0, 0, 0.3);
+      border-radius: 8px;
+    }
+
+    .intro-text {
+      max-width: 600px;
+      font-size: 1.1em;
+      line-height: 1.6;
+    }
+
+    .intro-text h2 {
+      font-size: 1.5em;
+      margin-bottom: 15px;
+      color: #7b5e3b;
+    }
+
+    .bookshelf-title {
+      text-align: center;
+      font-size: 1.8em;
+      margin: 20px 0 10px 0;
+      color: #7b5e3b;
+      font-style: italic;
+    }
+    .shelf {
+      display: flex;
+      justify-content: center;
+      align-items: flex-end;
+      padding: 40px 20px;
+      background: linear-gradient(to bottom, #d2b48c, #a67c52);
+      border-bottom: 8px solid #7b5e3b;
+      box-shadow: inset 0 -5px 10px rgba(0, 0, 0, 0.3);
+      border-radius: 5px;
+      margin: 20px auto;
+      width: 80%;
+    }
+
+    .book {
+      margin: 0 25px;
+      text-align: center;
+    }
+
+    .book img {
+      width: 150px;
+      height: 220px;
+      object-fit: cover;
+      border: 3px solid #7b5e3b;
+      box-shadow: 2px 4px 6px rgba(0, 0, 0, 0.4);
+      cursor: pointer;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .book img:hover {
+      transform: translateY(-10px) scale(1.05);
+      box-shadow: 4px 8px 12px rgba(0, 0, 0, 0.6);
+    }
+
+    section {
+      padding: 40px;
+      border-bottom: 2px solid #ddd;
+    }
+
+    section h2 {
+      margin-bottom: 15px;
+    }
+
+    section img {
+      width: 400px;
+      height: auto;
+      border: 2px solid #c4a484;
+      margin-bottom: 15px;
+    }
+
+    .back {
+      display: inline-block;
+      margin-top: 10px;
+      text-decoration: none;
+      color: #c4a484;
+      font-weight: bold;
+    }
+
+    .back:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <header id="top">Jane Austen's 'Classics' (Fanpage)</header>
+
+  <!-- Intro Section -->
+  <section class="intro">
+    <img src="jane.jpg" alt="Jane Austen Portrait">
+    <div class="intro-text">
+      <h2>Why I Always Yearn for Her Books</h2>
+      <p>
+        What I love most about Jane Austen’s writing is its simplicity and honesty. 
+        Her stories are raw yet graceful with sharp wit and heartfelt emotion. 
+        The way she portrays the human flaws and virtues in her books in such a way that feels timeless and genuine. 
+        She make her novels both comforting and thought-provoking. 
+        It is this balance of simplicity and depth that makes me return to her works again and again.
+      </p>
+    </div>
+  </section>
+
+  <h2 class="bookshelf-title">My Bookshelf of Faves</h2>
+  <div class="shelf">
+    <div class="book">
+      <a href="#pride">
+        <img src="Pride and Prejudice.jpg" alt="Pride and Prejudice">
+      </a>
+    </div>
+    <div class="book">
+      <a href="#sense">
+        <img src="Sense and Sensibility.jpg" alt="Sense and Sensibility">
+      </a>
+    </div>
+  </div>
+
+  <div class="shelf">
+    <div class="book">
+      <a href="#emma">
+        <img src="Emma.jpg" alt="Emma">
+      </a>
+    </div>
+    <div class="book">
+      <a href="#persuasion">
+        <img src="Persuasion.jpg" alt="Persuasion">
+      </a>
+    </div>
+  </div>
+
+  <section id="pride">
+    <h2>Pride and Prejudice</h2>
+    <img src="pride_gif.gif" alt="Pride and Prejudice">
+    <p><strong>Release Date:</strong> 1813</p>
+    <p><strong>Main Characters:</strong> Elizabeth Bennet, Mr. Darcy, Jane Bennet, Mr. Bingley, Mr. Collins</p>
+    <p><strong>Synopsis:</strong> A witty and romantic exploration of manners, morality, and marriage. Elizabeth Bennet navigates family pressures and societal expectations, while her evolving relationship with the wealthy and initially aloof Mr. Darcy highlights the dangers of pride and prejudice.</p>
+    <p><strong>Favorite Line:</strong> “In vain I have struggled. It will not do. My feelings will no longer be repressed. You must allow me to tell you how ardently I admire and love you.”</p>
+    <p><strong>Personal Rating:</strong> ★★★★★ (5/5)</p>
+    <p><strong>Comment:</strong> I need my own Mr. Darcy</p>
+    <a href="#top" class="back">⬆ Back to top</a>
+  </section>
+
+  <section id="sense">
+    <h2>Sense and Sensibility</h2>
+    <img src="sense_gif.gif" alt="Sense and Sensibility">
+    <p><strong>Release Date:</strong> 1811</p>
+    <p><strong>Main Characters:</strong> Elinor Dashwood, Marianne Dashwood, Edward Ferrars, Colonel Brandon, John Willoughby</p>
+    <p><strong>Synopsis:</strong> The contrasting personalities of the Dashwood sisters—practical Elinor and passionate Marianne—shape their experiences of love, heartbreak, and resilience. The novel explores reason versus emotion, and the need for balance in navigating society and romance.</p>
+    <p><strong>Favorite Line:</strong> “To be informed and not to become a better person, is a crime.”</p>
+    <p><strong>Personal Rating:</strong> ★★★★☆ (4/5)</p>
+    <p><strong>Comment:</strong> TT</p>
+    <a href="#top" class="back">⬆ Back to top</a>
+  </section>
+
+  <section id="emma">
+    <h2>Emma</h2>
+    <img src="emma_gif.gif" alt="Emma">
+    <p><strong>Release Date:</strong> 1815</p>
+    <p><strong>Main Characters:</strong> Emma Woodhouse, Mr. Knightley, Harriet Smith, Frank Churchill, Jane Fairfax</p>
+    <p><strong>Synopsis:</strong> Emma Woodhouse, clever and wealthy, is convinced she knows what’s best for others when it comes to romance. Her misguided matchmaking causes misunderstandings, but also leads to her own personal growth and self-discovery about love and humility.</p>
+    <p><strong>Favorite Line:</strong> “If I loved you less, I might be able to talk about it more.”</p>
+    <p><strong>Personal Rating:</strong> ★★★☆☆ (3/5)</p>
+    <p><strong>Comment:</strong> The 17 years age gap is crazyyy</p>	
+    <a href="#top" class="back">⬆ Back to top</a>
+  </section>
+
+  <section id="persuasion">
+    <h2>Persuasion</h2>
+    <img src="persuasion_gif.gif" alt="Persuasion">
+    <p><strong>Release Date:</strong> 1817 (posthumous)</p>
+    <p><strong>Main Characters:</strong> Anne Elliot, Captain Wentworth, Sir Walter Elliot, Lady Russell</p>
+    <p><strong>Synopsis:</strong> At 27, Anne Elliot is persuaded to reject her true love, Captain Wentworth, due to his lack of fortune. Years later, their paths cross again, offering a poignant story of second chances, resilience, and enduring love.</p>
+    <p><strong>Favorite Line:</strong> “You pierce my soul. I am half agony, half hope.”</p>
+    <p><strong>Personal Rating:</strong> ★★★★★ (5/5)</p>
+    <p><strong>Comment:</strong> Anne Elliot is so real</p>
+    <a href="#top" class="back">⬆ Back to top</a>
+  </section>
+</body>
+</html>
