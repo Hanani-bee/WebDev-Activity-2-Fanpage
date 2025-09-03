@@ -1,8 +1,8 @@
 <!DOCTYPE html>
-
+<html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Jane Austen Fanpage: The Classics</title>
+  <title>Jane Austen Fanpage</title>
   <style>
     body {
       font-family: Georgia, serif;
@@ -20,6 +20,7 @@
       font-weight: bold;
       color: white;
     }
+
     .intro {
       display: flex;
       align-items: center;
@@ -57,6 +58,7 @@
       color: #7b5e3b;
       font-style: italic;
     }
+
     .shelf {
       display: flex;
       justify-content: center;
@@ -89,38 +91,10 @@
       transform: translateY(-10px) scale(1.05);
       box-shadow: 4px 8px 12px rgba(0, 0, 0, 0.6);
     }
-
-    section {
-      padding: 40px;
-      border-bottom: 2px solid #ddd;
-    }
-
-    section h2 {
-      margin-bottom: 15px;
-    }
-
-    section img {
-      width: 400px;
-      height: auto;
-      border: 2px solid #c4a484;
-      margin-bottom: 15px;
-    }
-
-    .back {
-      display: inline-block;
-      margin-top: 10px;
-      text-decoration: none;
-      color: #c4a484;
-      font-weight: bold;
-    }
-
-    .back:hover {
-      text-decoration: underline;
-    }
   </style>
 </head>
 <body>
-  <header id="top">Jane Austen's 'Classics' (Fanpage)</header>
+  <header>Jane Austen's 'Classics' (Fanpage)</header>
 
   <!-- Intro Section -->
   <section class="intro">
@@ -131,21 +105,23 @@
         What I love most about Jane Austen’s writing is its simplicity and honesty. 
         Her stories are raw yet graceful with sharp wit and heartfelt emotion. 
         The way she portrays the human flaws and virtues in her books in such a way that feels timeless and genuine. 
-        She make her novels both comforting and thought-provoking. 
+        She makes her novels both comforting and thought-provoking. 
         It is this balance of simplicity and depth that makes me return to her works again and again.
       </p>
     </div>
   </section>
 
+  <!-- Bookshelf -->
   <h2 class="bookshelf-title">My Bookshelf of Faves</h2>
+
   <div class="shelf">
     <div class="book">
-      <a href="#pride">
+      <a href="pride_and_prejudice.html">
         <img src="Pride and Prejudice.jpg" alt="Pride and Prejudice">
       </a>
     </div>
     <div class="book">
-      <a href="#sense">
+      <a href="sense_and_sensibility.html">
         <img src="Sense and Sensibility.jpg" alt="Sense and Sensibility">
       </a>
     </div>
@@ -153,63 +129,16 @@
 
   <div class="shelf">
     <div class="book">
-      <a href="#emma">
+      <a href="emma.html">
         <img src="Emma.jpg" alt="Emma">
       </a>
     </div>
     <div class="book">
-      <a href="#persuasion">
+      <a href="persuasion.html">
         <img src="Persuasion.jpg" alt="Persuasion">
       </a>
     </div>
   </div>
-
-  <section id="pride">
-    <h2>Pride and Prejudice</h2>
-    <img src="pride_gif.gif" alt="Pride and Prejudice">
-    <p><strong>Release Date:</strong> 1813</p>
-    <p><strong>Main Characters:</strong> Elizabeth Bennet, Mr. Darcy, Jane Bennet, Mr. Bingley, Mr. Collins</p>
-    <p><strong>Synopsis:</strong> A witty and romantic exploration of manners, morality, and marriage. Elizabeth Bennet navigates family pressures and societal expectations, while her evolving relationship with the wealthy and initially aloof Mr. Darcy highlights the dangers of pride and prejudice.</p>
-    <p><strong>Favorite Line:</strong> “In vain I have struggled. It will not do. My feelings will no longer be repressed. You must allow me to tell you how ardently I admire and love you.”</p>
-    <p><strong>Personal Rating:</strong> ★★★★★ (5/5)</p>
-    <p><strong>Comment:</strong> I need my own Mr. Darcy</p>
-    <a href="#top" class="back">⬆ Back to top</a>
-  </section>
-
-  <section id="sense">
-    <h2>Sense and Sensibility</h2>
-    <img src="sense_gif.gif" alt="Sense and Sensibility">
-    <p><strong>Release Date:</strong> 1811</p>
-    <p><strong>Main Characters:</strong> Elinor Dashwood, Marianne Dashwood, Edward Ferrars, Colonel Brandon, John Willoughby</p>
-    <p><strong>Synopsis:</strong> The contrasting personalities of the Dashwood sisters—practical Elinor and passionate Marianne—shape their experiences of love, heartbreak, and resilience. The novel explores reason versus emotion, and the need for balance in navigating society and romance.</p>
-    <p><strong>Favorite Line:</strong> “To be informed and not to become a better person, is a crime.”</p>
-    <p><strong>Personal Rating:</strong> ★★★★☆ (4/5)</p>
-    <p><strong>Comment:</strong> TT</p>
-    <a href="#top" class="back">⬆ Back to top</a>
-  </section>
-
-  <section id="emma">
-    <h2>Emma</h2>
-    <img src="emma_gif.gif" alt="Emma">
-    <p><strong>Release Date:</strong> 1815</p>
-    <p><strong>Main Characters:</strong> Emma Woodhouse, Mr. Knightley, Harriet Smith, Frank Churchill, Jane Fairfax</p>
-    <p><strong>Synopsis:</strong> Emma Woodhouse, clever and wealthy, is convinced she knows what’s best for others when it comes to romance. Her misguided matchmaking causes misunderstandings, but also leads to her own personal growth and self-discovery about love and humility.</p>
-    <p><strong>Favorite Line:</strong> “If I loved you less, I might be able to talk about it more.”</p>
-    <p><strong>Personal Rating:</strong> ★★★☆☆ (3/5)</p>
-    <p><strong>Comment:</strong> The 17 years age gap is crazyyy</p>	
-    <a href="#top" class="back">⬆ Back to top</a>
-  </section>
-
-  <section id="persuasion">
-    <h2>Persuasion</h2>
-    <img src="persuasion_gif.gif" alt="Persuasion">
-    <p><strong>Release Date:</strong> 1817 (posthumous)</p>
-    <p><strong>Main Characters:</strong> Anne Elliot, Captain Wentworth, Sir Walter Elliot, Lady Russell</p>
-    <p><strong>Synopsis:</strong> At 27, Anne Elliot is persuaded to reject her true love, Captain Wentworth, due to his lack of fortune. Years later, their paths cross again, offering a poignant story of second chances, resilience, and enduring love.</p>
-    <p><strong>Favorite Line:</strong> “You pierce my soul. I am half agony, half hope.”</p>
-    <p><strong>Personal Rating:</strong> ★★★★★ (5/5)</p>
-    <p><strong>Comment:</strong> Anne Elliot is so real</p>
-    <a href="#top" class="back">⬆ Back to top</a>
-  </section>
 </body>
 </html>
+
